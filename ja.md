@@ -41,5 +41,6 @@ Google Apps Script内で、APIとして公開を行うと、表示されるURL�
 }
 ```
 返り値
-```Success
+```
+"Success"
 ```
