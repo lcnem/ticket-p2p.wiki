@@ -45,7 +45,8 @@ Google Apps Script内で、APIとして公開を行うと、表示されるURL�
 "Success"
 ```
 
-## クレジットカードの例
+## Node.JS、Stripeをつかったクレジットカードの例
+### フロントエンド
 ```
 const generalPrice = 0;
 const studentPrice = 0;
@@ -53,6 +54,7 @@ const generalLimit = 0;
 const studentLimit = 0;
 let generalPurchased = 0;
 let studentPurchased = 0;
+//Google Apps ScriptにGetして取得しておく。
 
 if(isNaN(general)) {
   general = 0;
@@ -132,4 +134,17 @@ Stripe.card.createToken({
   console.log(response.id);
   result.complete("success");
 });
+```
+###バックエンド
+```
+const stripe = require('stripe')("");
+
+let token = req.body.token;
+var query = {
+  amount: price,
+  currency: 'jpy',
+  card: token
+};
+await stripe.charges.create(query);
+//GoogleAppsScriptにPost
 ```
