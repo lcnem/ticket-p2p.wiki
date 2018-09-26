@@ -135,7 +135,7 @@ Stripe.card.createToken({
   result.complete("success");
 });
 ```
-###バックエンド
+### バックエンド
 ```
 const stripe = require('stripe')("");
 
