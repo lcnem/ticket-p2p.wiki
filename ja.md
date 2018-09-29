@@ -6,7 +6,9 @@
 以下のスプレッドシートでは、GoogleAppsScriptを使用して残数管理やブロックチェーンアドレスのQR化、メールの送信までの処理を行っています。
 
 [テンプレート](https://docs.google.com/spreadsheets/d/10joYkXCxWBa21Dw7r8wY8ny4JdZXv_CbPUeV0sWhzAc/edit?usp=sharing)
-上記スプレッドシートから、スクリプトエディタを開くとGoogle Apps Scriptのコードが開けます。
+
+上記スプレッドシートを、ファイル→コピーを作成、をしてください。
+コピーしたスプレッドシートから、ツール→スクリプトエディタを開くとGoogle Apps Scriptのコードが開けます。
 
 複製した後、使う前に、GASのコード内の以下のパラメータに各自のものを代入してください。値は、ちけっとピアツーピアのイベント編集画面に表示されています。
 ```
