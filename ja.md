@@ -1,5 +1,9 @@
 # 使い方
-以下のGoogleスプレッドシート+Google Apps Scriptを複製することで、独自のUIで簡単にサイトに独自のチケット販売システムを埋め込むことができます。
+## 拡張性
+本システムは、イベントサイトからチケット購入サイトへ遷移させることなく、イベントサイト内にチケット販売を埋め込むことを可能にするために、チケットとなるブロックチェーンのアドレス発行APIのみサポートしており、残数管理やメール送信はGoogle Apps Scriptで、決済処理はStripe等で行っていただくことになります。
+
+## Google Apps Script
+以下のスプレッドシートでは、GoogleAppsScriptを使用して残数管理やブロックチェーンアドレスのQR化、メールの送信までの処理を行っています。
 
 [テンプレート](https://docs.google.com/spreadsheets/d/10joYkXCxWBa21Dw7r8wY8ny4JdZXv_CbPUeV0sWhzAc/edit?usp=sharing)
 
@@ -120,7 +124,7 @@ if (!result) {
   return;
 }
 
-Stripe.setPublishableKey("");
+Stripe.setPublishableKey("公開鍵");
 Stripe.card.createToken({
   number: result.details.cardNumber,
   cvc: result.details.cardSecurityCode,
@@ -137,7 +141,7 @@ Stripe.card.createToken({
 ```
 ### バックエンド
 ```
-const stripe = require('stripe')("");
+const stripe = require('stripe')("秘密鍵");
 
 let token = req.body.token;
 var query = {
@@ -146,5 +150,5 @@ var query = {
   card: token
 };
 await stripe.charges.create(query);
-//GoogleAppsScriptにPost
+//その後、GoogleAppsScriptにPost
 ```
