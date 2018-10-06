@@ -10,12 +10,11 @@ POST BODY
   userId: string,
   eventId: string,
   privateKey: string,
-  groups: {
-    [groupName: string]: {
-      reservation: string
-    }
-  },
-  customerId: string
+  customerId: string,
+  request: {
+    group: string,
+    reservation: string
+  }[]
 }
 ```
 |フィールド名|説明|
@@ -23,18 +22,23 @@ POST BODY
 |userId|ユーザーID|
 |eventId|イベントID|
 |privateKey|秘密鍵|
-|groupName|区分|
+|group|区分|
 |reservation|予約情報(A12など)|
 |customerId|自由。イベントサイトにおけるユーザーIDなど。|
 
 ## Response
 ### 200(Success)
 ```
-[string]
+qr: string[]
 ```
+|フィールド名|説明|
+---|---
+|qr|QRコード画像のURLの配列。|
+
 ### 40X(Error)
 ```
-errorMessage
+errorMessage: string
 ```
-
-QRコード画像のURLの配列
+|フィールド名|説明|
+---|---
+|errorMessage|エラーメッセージ|
