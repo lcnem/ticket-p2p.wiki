@@ -14,7 +14,8 @@ POST BODY
     [groupName: string]: {
       reservation: string
     }
-  }
+  },
+  customerId: string
 }
 ```
 |フィールド名|説明|
@@ -24,3 +25,4 @@ POST BODY
 |privateKey|秘密鍵|
 |groupName|区分|
 |reservation|予約情報(A12など)|
+|customerId|自由。イベントサイトにおけるユーザーIDなど。|
