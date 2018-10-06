@@ -42,3 +42,12 @@ errorMessage: string
 |フィールド名|説明|
 ---|---
 |errorMessage|エラーメッセージ|
+
+|エラーメッセージ|説明
+---|---
+|INVALID_PARAMETERS|無効なパラメータ|
+|INVALID_ID|無効なユーザーIDもしくはイベントID|
+|INVALID_PRIVATE_KEY|無効な秘密鍵|
+|INVALID_GROUP|無効な区分|
+|CAPACITY_OVER|定員超過|
+|ALREADY_RESERVED|すでに予約された席|
