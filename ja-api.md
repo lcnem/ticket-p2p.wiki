@@ -26,3 +26,11 @@ POST BODY
 |groupName|区分|
 |reservation|予約情報(A12など)|
 |customerId|自由。イベントサイトにおけるユーザーIDなど。|
+
+### Response
+```
+[string]
+```
+200であれば成功
+40Xであれば失敗
+QRのURLの配列
