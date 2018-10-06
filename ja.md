@@ -50,10 +50,12 @@ QRコードスキャナのページはURLさえ完全に一致していればGoo
 ## NEMブロックチェーンに対応したウォレット
 
 無効化したアドレスに対しては、
-(LCNEM Wallet)[https://wallet.lcnem.cc]
+[LCNEM Wallet](https://wallet.lcnem.cc)
 から報酬を送ると簡単です。
 
 また、NEM公式の[Nano Wallet](https://nem.io/downloads/)を使うこともできますが、LCNEM Walletのほうが便利です。
+
+その他、NEMブロックチェーンに対応したウォレットすべてを利用可能です。
 
 
 ## 拡張性
