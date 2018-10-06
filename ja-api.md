@@ -1,0 +1,26 @@
+#
+
+URL
+```
+https://ticket-p2p.net/api/issueTickets
+```
+POST BODY
+```
+{
+  userId: string,
+  eventId: string,
+  privateKey: string,
+  groups: {
+    [groupName: string]: {
+      reservation: string
+    }
+  }
+}
+```
+|フィールド名|説明|
+---|---
+|userId|ユーザーID|
+|eventId|イベントID|
+|privateKey|秘密鍵|
+|groupName|区分|
+|reservation|予約情報(A12など)|
