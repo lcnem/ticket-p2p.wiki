@@ -27,10 +27,14 @@ POST BODY
 |reservation|予約情報(A12など)|
 |customerId|自由。イベントサイトにおけるユーザーIDなど。|
 
-### Response
+## Response
+### 200(Success)
 ```
 [string]
 ```
-200であれば成功、40Xであれば失敗
+### 40X(Error)
+```
+errorMessage
+```
 
 QRコード画像のURLの配列
