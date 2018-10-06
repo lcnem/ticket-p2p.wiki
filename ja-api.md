@@ -22,9 +22,9 @@ POST BODY
 |userId|ユーザーID|
 |eventId|イベントID|
 |privateKey|秘密鍵|
+|customerId|自由。イベントサイトにおけるユーザーIDなど。|
 |group|区分|
 |reservation|予約情報(A12など)|
-|customerId|自由。イベントサイトにおけるユーザーIDなど。|
 
 ## Response
 ### 200(Success)
