@@ -36,6 +36,19 @@ QUERY PARAMETERS
 |capacity|定員|
 |reservations|すでにとられた予約情報(A12など)の配列|
 
+### 40X(Error)
+```
+errorMessage: string
+```
+|フィールド名|説明|
+---|---
+|errorMessage|エラーメッセージ|
+
+|エラーメッセージ|説明
+---|---
+|INVALID_PARAMETERS|無効なパラメータ|
+|INVALID_ID|無効なユーザーIDもしくはイベントID|
+
 # チケット発行
 
 URL
