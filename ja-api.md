@@ -1,3 +1,31 @@
+# 予約情報取得API
+**CORS対応**
+
+URL
+```
+https://ticket-p2p.net/api/reservations
+```
+QUERY PARAMETERS
+```
+{
+  userId: string,
+  eventId: string
+}
+```
+|フィールド名|説明|
+---|---
+|userId|ユーザーID|
+|eventId|イベントID|
+
+## Response
+### 200(Success)
+```
+reservations: string[]
+```
+|フィールド名|説明|
+---|---
+|reservations|すでにとられた予約情報(A12など)の配列|
+
 # チケット発行API
 
 URL
