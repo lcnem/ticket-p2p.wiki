@@ -3,8 +3,8 @@
 ## Node.JS、Stripeをつかったクレジットカードの例
 ### フロントエンド
 ```
-const generalPrice = 0;
-const studentPrice = 0;
+const generalPrice = [一般料金];
+const studentPrice = [学生料金];
 const generalLimit = 0;
 const studentLimit = 0;
 let generalPurchased = 0;
