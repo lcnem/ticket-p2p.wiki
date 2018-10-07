@@ -1,1 +1,1 @@
-* [82cf53](https://github.com/lcnem/ticket-p2p/wiki/ja-api-82cf53) 2018/10/08
+* [v1](https://github.com/lcnem/ticket-p2p/wiki/ja-api-v1)
