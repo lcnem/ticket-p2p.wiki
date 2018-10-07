@@ -3,7 +3,7 @@
 
 URL
 ```
-https://ticket-p2p.net/api/reservations
+https://ticket-p2p.net/api/82cf53/salesConditions
 ```
 QUERY PARAMETERS
 ```
@@ -20,17 +20,27 @@ QUERY PARAMETERS
 ## Response
 ### 200(Success)
 ```
-reservations: string[]
+{
+  groups: {
+    name: string,
+    purchased: number,
+    capacity: number
+  }[],
+  reservations: string[]
+}
 ```
 |フィールド名|説明|
 ---|---
+|name|グループ名|
+|purchased|購入された数|
+|capacity|定員|
 |reservations|すでにとられた予約情報(A12など)の配列|
 
 # チケット発行API
 
 URL
 ```
-https://ticket-p2p.net/api/issueTickets
+https://ticket-p2p.net/api/82cf53/issueTickets
 ```
 POST BODY
 ```
