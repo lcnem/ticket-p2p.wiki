@@ -3,33 +3,12 @@
 ## Node.JS、Stripeをつかったクレジットカードの例
 ### フロントエンド
 ```
+let general = [一般購入数];
+let student = [学生購入数];
 const generalPrice = [一般料金];
 const studentPrice = [学生料金];
-const generalLimit = 0;
-const studentLimit = 0;
-let generalPurchased = 0;
-let studentPurchased = 0;
-//Google Apps ScriptにGetして取得しておく。
 
-if(isNaN(general)) {
-  general = 0;
-}
-if(isNaN(student)) {
-  student = 0;
-}
-
-if(!general && !student) {
-  return;
-}
-
-if (generalPurchased + general > generalLimit) {
-  return;
-}
-
-if (studentPurchased + student > studentLimit) {
-  return;
-}
-
+//以下より、PaymentRequestAPI用のコード。
 var price = generalPrice * general + studentPrice * student;
 
 let supportedInstruments = [{
@@ -74,8 +53,9 @@ let result = await request.show();
 if (!result) {
   return;
 }
+//以上、PaymentRequestAPI用のコード。
 
-Stripe.setPublishableKey("公開鍵");
+Stripe.setPublishableKey("[Stripeの公開鍵]");
 Stripe.card.createToken({
   number: result.details.cardNumber,
   cvc: result.details.cardSecurityCode,
@@ -86,14 +66,16 @@ Stripe.card.createToken({
     result.complete("fail");
     return;
   }
+  //response.idが、クレジットカードの不可逆トークン。これをバックエンドに送信し、決済を完了させる。
   console.log(response.id);
   result.complete("success");
 });
 ```
 ### バックエンド
 ```
-const stripe = require('stripe')("秘密鍵");
+const stripe = require('stripe')("[Stripeの秘密鍵]");
 
+//Bodyパラメータ"token"に、response.idを入れた例。
 let token = req.body.token;
 var query = {
   amount: price,
@@ -101,5 +83,7 @@ var query = {
   card: token
 };
 await stripe.charges.create(query);
-//その後、GoogleAppsScriptにPost
+//決済完了。
+
+//その後、API"issueTickets"を使う。
 ```
