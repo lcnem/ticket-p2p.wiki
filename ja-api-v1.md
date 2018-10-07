@@ -1,11 +1,13 @@
-# 予約情報取得
+# 購入状況取得
+すでに購入されたチケットの区分と、予約情報を取得します。
+
 **CORS対応**
 
-URL
+### URL
 ```
 https://ticket-p2p.net/api/v1/salesConditions
 ```
-QUERY PARAMETERS
+### QUERY PARAMETERS
 ```
 {
   userId: string,
@@ -50,12 +52,13 @@ errorMessage: string
 |INVALID_ID|無効なユーザーIDもしくはイベントID|
 
 # チケット発行
+チケットとなるnemアドレスを発行します。これにより定員枠を消費します。定員枠を超える発行をすることはできません。
 
-URL
+### URL
 ```
 https://ticket-p2p.net/api/v1/issueTickets
 ```
-POST BODY
+### POST BODY
 ```
 {
   userId: string,
@@ -108,18 +111,20 @@ errorMessage: string
 |ALREADY_RESERVED|すでに予約された席|
 
 # キャンセル
+キャンセルします。これにより定員枠は開放されます。
+キャンセルとは、nemアドレスのイベントへの紐付けを解くことであり、ブロックチェーン上でトランザクションが発生することを意味しません。
+通報されて無効化されたチケットは、ダッシュボード経由でキャンセルすることができます。この機能は、購入者の都合が悪くなってキャンセルする場合に使います。
 
-URL
+### URL
 ```
 https://ticket-p2p.net/api/v1/cancelTicket
 ```
-POST BODY
+### POST BODY
 ```
 {
   userId: string,
   eventId: string,
   privateKey: string,
-  customerId: string,
   ticket: string
 }
 ```
@@ -128,7 +133,6 @@ POST BODY
 |userId|ユーザーID|
 |eventId|イベントID|
 |privateKey|秘密鍵|
-|customerId|イベントサイトにおけるユーザーIDなど、発行時に指定したもの|
 |ticket|チケット(NEMアドレス)|
 
 ## Response
