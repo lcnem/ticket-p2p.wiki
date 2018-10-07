@@ -3,7 +3,7 @@
 
 URL
 ```
-https://ticket-p2p.net/api/82cf53/salesConditions
+https://ticket-p2p.net/api/v1/salesConditions
 ```
 QUERY PARAMETERS
 ```
@@ -40,7 +40,7 @@ QUERY PARAMETERS
 
 URL
 ```
-https://ticket-p2p.net/api/82cf53/issueTickets
+https://ticket-p2p.net/api/v1/issueTickets
 ```
 POST BODY
 ```
@@ -98,7 +98,7 @@ errorMessage: string
 
 URL
 ```
-https://ticket-p2p.net/api/82cf53/cancelTicket
+https://ticket-p2p.net/api/v1/cancelTicket
 ```
 POST BODY
 ```
