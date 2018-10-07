@@ -3,6 +3,7 @@
 ## Node.JS、Stripeをつかったクレジットカードの例
 ### フロントエンド
 ```
+//API"salesConditions"により、すでに購入された数などを取得しておく。
 let general = [一般購入数];
 let student = [学生購入数];
 const generalPrice = [一般料金];
