@@ -1,4 +1,4 @@
-# 予約情報取得API
+# 予約情報取得
 **CORS対応**
 
 URL
@@ -36,7 +36,7 @@ QUERY PARAMETERS
 |capacity|定員|
 |reservations|すでにとられた予約情報(A12など)の配列|
 
-# チケット発行API
+# チケット発行
 
 URL
 ```
@@ -67,11 +67,15 @@ POST BODY
 ## Response
 ### 200(Success)
 ```
-qr: string[]
+{
+  ticket: string,
+  qrUrl: string
+}[]
 ```
 |フィールド名|説明|
 ---|---
-|qr|QRコード画像のURLの配列。|
+|ticket|チケット(NEMアドレス)|
+|qrUrl|QRコード画像のURL|
 
 ### 40X(Error)
 ```
@@ -89,3 +93,48 @@ errorMessage: string
 |INVALID_GROUP|無効な区分|
 |CAPACITY_OVER|定員超過|
 |ALREADY_RESERVED|すでに予約された席|
+
+# キャンセル
+
+URL
+```
+https://ticket-p2p.net/api/82cf53/cancelTicket
+```
+POST BODY
+```
+{
+  userId: string,
+  eventId: string,
+  privateKey: string,
+  customerId: string,
+  ticket: string
+}
+```
+|フィールド名|説明|
+---|---
+|userId|ユーザーID|
+|eventId|イベントID|
+|privateKey|秘密鍵|
+|customerId|イベントサイトにおけるユーザーIDなど、発行時に指定したもの|
+|ticket|チケット(NEMアドレス)|
+
+## Response
+### 200(Success)
+```
+```
+
+### 40X(Error)
+```
+errorMessage: string
+```
+|フィールド名|説明|
+---|---
+|errorMessage|エラーメッセージ|
+
+|エラーメッセージ|説明
+---|---
+|INVALID_PARAMETERS|無効なパラメータ|
+|INVALID_ID|無効なユーザーIDもしくはイベントID|
+|INVALID_PRIVATE_KEY|無効な秘密鍵|
+|INVALID_TICKET|無効なチケット|
+|INVALID_CUSTOMER_ID|無効な顧客ID|
