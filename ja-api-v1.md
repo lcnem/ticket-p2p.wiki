@@ -1,3 +1,8 @@
+#エンドポイント
+```
+https://ticket-p2p.net/api/v1/
+```
+
 # 購入状況取得
 すでに購入されたチケットの区分と、予約情報を取得します。
 
@@ -5,13 +10,13 @@
 
 ### URL
 ```
-https://ticket-p2p.net/api/v1/salesConditions
+/salesConditions
 ```
 ### QUERY PARAMETERS
 ```
 {
-  userId: string,
-  eventId: string
+  userId: "ユーザーID",
+  eventId: "イベントID"
 }
 ```
 |フィールド名|説明|
@@ -23,12 +28,22 @@ https://ticket-p2p.net/api/v1/salesConditions
 ### 200(Success)
 ```
 {
-  groups: {
-    name: string,
-    purchased: number,
-    capacity: number
-  }[],
-  reservations: string[]
+  groups: [
+    {
+      name: "一般",
+      purchased: 6,
+      capacity: 12
+    },
+    {
+      name: "学生",
+      purchased: 3,
+      capacity: 6
+    }
+  ],
+  reservations: [
+    "A1",
+    "A3"
+  ]
 }
 ```
 |フィールド名|説明|
@@ -40,12 +55,8 @@ https://ticket-p2p.net/api/v1/salesConditions
 
 ### 40X(Error)
 ```
-errorMessage: string
+INVALID_PARAMETERS
 ```
-|フィールド名|説明|
----|---
-|errorMessage|エラーメッセージ|
-
 |エラーメッセージ|説明
 ---|---
 |INVALID_PARAMETERS|無効なパラメータ|
@@ -56,19 +67,25 @@ errorMessage: string
 
 ### URL
 ```
-https://ticket-p2p.net/api/v1/issueTickets
+/issueTickets
 ```
 ### POST BODY
 ```
 {
-  userId: string,
-  eventId: string,
-  privateKey: string,
-  customerId: string,
-  request: {
-    group: string,
-    reservation: string
-  }[]
+  userId: "ユーザーID",
+  eventId: "イベントID",
+  privateKey: "秘密鍵",
+  customerId: "顧客ID",
+  requests: [
+    {
+      group: "一般",
+      resevation: "B6"
+    },
+    {
+      group: "一般",
+      reservation: "B7"
+    }
+  ]
 }
 ```
 |フィールド名|説明|
@@ -83,10 +100,16 @@ https://ticket-p2p.net/api/v1/issueTickets
 ## Response
 ### 200(Success)
 ```
-{
-  ticket: string,
-  qrUrl: string
-}[]
+[
+  {
+    ticket: "NXXXXX",
+    qrUrl: "https://"
+  },
+  {
+    ticket: "NXXXXX",
+    qrUrl: "https://"
+  }
+]
 ```
 |フィールド名|説明|
 ---|---
@@ -95,11 +118,8 @@ https://ticket-p2p.net/api/v1/issueTickets
 
 ### 40X(Error)
 ```
-errorMessage: string
+INVALID_PARAMETERS
 ```
-|フィールド名|説明|
----|---
-|errorMessage|エラーメッセージ|
 
 |エラーメッセージ|説明
 ---|---
@@ -117,15 +137,15 @@ errorMessage: string
 
 ### URL
 ```
-https://ticket-p2p.net/api/v1/cancelTicket
+/cancelTicket
 ```
 ### POST BODY
 ```
 {
-  userId: string,
-  eventId: string,
-  privateKey: string,
-  ticket: string
+  userId: "ユーザーID",
+  eventId: "イベントID",
+  privateKey: "秘密鍵",
+  ticket: "NXXXXX"
 }
 ```
 |フィールド名|説明|
@@ -142,11 +162,8 @@ https://ticket-p2p.net/api/v1/cancelTicket
 
 ### 40X(Error)
 ```
-errorMessage: string
+INVALID_PARAMETERS
 ```
-|フィールド名|説明|
----|---
-|errorMessage|エラーメッセージ|
 
 |エラーメッセージ|説明
 ---|---
