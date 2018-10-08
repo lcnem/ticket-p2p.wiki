@@ -10,7 +10,7 @@ https://ticket-p2p.net/api/v1/
 
 ### URL
 ```
-/salesConditions
+/sales-conditions
 ```
 ### QUERY PARAMETERS
 ```
@@ -67,7 +67,7 @@ INVALID_PARAMETERS
 
 ### URL
 ```
-/issueTickets
+/issue-tickets
 ```
 ### POST BODY
 ```
@@ -137,7 +137,7 @@ INVALID_PARAMETERS
 
 ### URL
 ```
-/cancelTicket
+/cancel-ticket
 ```
 ### POST BODY
 ```
