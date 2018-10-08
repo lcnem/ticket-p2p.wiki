@@ -31,12 +31,12 @@ https://ticket-p2p.net/api/v1/
   groups: [
     {
       name: "一般",
-      purchased: 6,
+      sales: 6,
       capacity: 12
     },
     {
       name: "学生",
-      purchased: 3,
+      sales: 3,
       capacity: 6
     }
   ],
@@ -49,7 +49,7 @@ https://ticket-p2p.net/api/v1/
 |フィールド名|説明|
 ---|---
 |name|グループ名|
-|purchased|購入された数|
+|sales|売れた数|
 |capacity|定員|
 |reservations|すでにとられた予約情報(A12など)の配列|
 
