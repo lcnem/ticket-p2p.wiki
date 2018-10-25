@@ -102,12 +102,12 @@ INVALID_PARAMETERS
 ```
 [
   {
-    ticket: "NXXXXX",
-    qrUrl: "https://"
+    ticket: "NBR74XXT5KPGTWV5FF4CZMRWTTN5DB3EKXRDNODZ",
+    qrUrl: "http://chart.apis.google.com/chart?chs=300x300&cht=qr&chl=NBR74XXT5KPGTWV5FF4CZMRWTTN5DB3EKXRDNODZ"
   },
   {
-    ticket: "NXXXXX",
-    qrUrl: "https://"
+    ticket: "NBR74XXT5KPGTWV5FF4CZHRWTTN5DBQEKXRDNODU",
+    qrUrl: "http://chart.apis.google.com/chart?chs=300x300&cht=qr&chl=NBR74XXT5KPGTWV5FF4CZHRWTTN5DBQEKXRDNODU"
   }
 ]
 ```
