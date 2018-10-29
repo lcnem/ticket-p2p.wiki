@@ -23,7 +23,7 @@ https://ticket-p2p.net/api/
 ---|---
 |userId|ユーザーID|
 |eventId|イベントID|
-
+* 750mnほど処理に時間がかかります
 ## Response
 ### 200(Success)
 ```
@@ -52,7 +52,7 @@ https://ticket-p2p.net/api/
 |sales|売れた数|
 |capacity|定員|
 |reservations|すでにとられた予約情報(A12など)の配列|
-
+* 750mnほど処理に時間がかかります
 ### 40X(Error)
 ```
 INVALID_PARAMETERS
@@ -96,7 +96,7 @@ INVALID_PARAMETERS
 |customerId|自由。イベントサイトにおけるユーザーIDなど。|
 |group|区分|
 |reservation|予約情報(A12など)|
-
+* 750mnほど処理に時間がかかります
 ## Response
 ### 200(Success)
 ```
