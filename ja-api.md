@@ -79,7 +79,7 @@ INVALID_PARAMETERS
   requests: [
     {
       group: "一般",
-      resevation: "B6"
+      reservation: "B6"
     },
     {
       group: "一般",
