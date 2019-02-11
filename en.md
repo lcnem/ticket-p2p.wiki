@@ -25,8 +25,7 @@ By remitting the reward on the blockchains to the first reporter of resale, it c
 
 I will describe the detailed commentary on “Ticket Peer to Peer” as follows.
 
-### Introduction
-On the premise that
+### Introduction(On the premise)
 ・Ticket is address of blockchains themselves
 ・Valid if the address has never received a transaction
 ・Invalid if the address has received a transaction
