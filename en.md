@@ -50,7 +50,7 @@ I will use the above information for explanation.
  
 
 ### When selling ticket:
-(In the billing game, it is “at the beginning of procedure of taking over account”.)
+(In the charge game, it is “at the beginning of procedure of taking over account”.)
 
 First of all, ticket seller or charge game operator will acquire the user’s phone number by using SMS authentication etc.
 
