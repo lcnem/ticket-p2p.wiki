@@ -30,23 +30,23 @@ I will describe the detailed commentary on “Ticket Peer to Peer” as follows.
 ・Valid if the address has never received a transaction<br>
 ・Invalid if the address has received a transaction
 
-In the ticket management system, ticket unique IDs are allocated.
-The 256 bit cryptographic hash function is H 256 (x), and we get as follows;
-Hash 1: = H 256 (ID)
-Hash 2: = H 256 (Hash 1)
-We consider those 256 bit hash values ​​as secret keys.
+In the ticket management system, ticket unique IDs are allocated.<br>
+The 256 bit cryptographic hash function is H 256 (x), and we get as follows;<br>
+Hash 1: = H 256 (ID)<br>
+Hash 2: = H 256 (Hash 1)<br>
+We consider those 256 bit hash values ​​as secret keys.<br>
 
-PrivateKey 1: = Hash 1
-PrivateKey 2: = Hash 2
+PrivateKey 1: = Hash 1<br>
+PrivateKey 2: = Hash 2<br>
 
 
  
-Derive the public key and address from each private key.
+Derive the public key and address from each private key.<br>
 
-PublicKey 1 = PublicKey (PrivateKey 1)
-Address 1 = Address (PublicKey 1)
-PublicKey 2 = PublicKey (PrivateKey 2)
-Address 2 = Address (PublicKey 2)
+PublicKey 1 = PublicKey (PrivateKey 1)<br>
+Address 1 = Address (PublicKey 1)<br>
+PublicKey 2 = PublicKey (PrivateKey 2)<br>
+Address 2 = Address (PublicKey 2)<br>
 
 The private key used by the ticket system (game system) to issue transactions is PrivateKeyS, the public key is PublicKeyS, and the address is AddressS.
 I will use the above information for explanation.
@@ -58,9 +58,9 @@ I will use the above information for explanation.
 
 First of all, ticket seller or charge game operator will acquire the user’s phone number by using SMS authentication etc.
 
-And then,
+And then,<br>
 
-CommonKey = f (PrivateKeyS, PublicKey 1) = f (PublicKeyS, PrivateKey 1)
+CommonKey = f (PrivateKeyS, PublicKey 1) = f (PublicKeyS, PrivateKey 1)<br>
 
 With Common key AES(Advanced Encryption Standard) encryption CBC mode(Cipher Block Chaining mode), the ticket (game) system encrypt the phone number. We define encrypted phone number as “Encrypt (Phone)”.
 
@@ -72,11 +72,11 @@ To put it clearly …
 the ticket (game) system sends the phone number to the Address 1 as an encrypted message on the NEM blockchains.
 
 ### When reselling:
-Suppose there are two players as follows:
+Suppose there are two players as follows:<br>
 
-Ticket seller (charge game operator)
-Reseller
-Secondary Purchaser
+Ticket seller (charge game operator)<br>
+Reseller<br>
+Secondary Purchaser<br>
 
 When resold, secondary purchaser can know the ticket (game account) ID.
 
