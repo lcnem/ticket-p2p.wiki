@@ -109,10 +109,12 @@ If you declare this declaration, you think that you will be BAN if you do resell
 
 In Game Theory, it means a “commitment”.
 
-1. Resale	2. Report	
-Do	①
-Do	Not do	②
-Not do		③
+|1.Resale|2.Report||
+|---|---|---|
+||Do|①|
+|Do|Not Do|②|
+|Not Do||③|
+
 In the game tree, it will be as above.
 
 We should calculate the equilibrium from behind.
