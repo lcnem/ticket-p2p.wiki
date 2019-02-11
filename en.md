@@ -1,5 +1,5 @@
 #What is Ticket Peer to Peer?
-~New System to Prevent illegal resale~
+New System to Prevent illegal resale
  
 
 The system of preventing resale  “Ticket Peer to Peer” developed by LCNEM.
