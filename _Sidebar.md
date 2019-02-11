@@ -1,6 +1,0 @@
-* [ja](https://github.com/lcnem/ticket-p2p/wiki/ja)
-  * [api](https://github.com/lcnem/ticket-p2p/wiki/ja-api)
-  * [stripe](https://github.com/lcnem/ticket-p2p/wiki/ja-stripe)
-* [en](https://github.com/lcnem/ticket-p2p/wiki/en)
-  * [api](https://github.com/lcnem/ticket-p2p/wiki/en-api)
-  * [stripe](https://github.com/lcnem/ticket-p2p/wiki/en-stripe)
