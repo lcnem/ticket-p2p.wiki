@@ -1,4 +1,4 @@
-# What is Ticket Peer to Peer?
+# Ticket Peer to Peer
 **New System to Prevent illegal resale**
  
 
