@@ -36,7 +36,6 @@ Hash 1: = H 256 (ID)
 Hash 2: = H 256 (Hash 1)
 We consider those 256 bit hash values ​​as secret keys.
 
-That is
 PrivateKey 1: = Hash 1
 PrivateKey 2: = Hash 2
 
@@ -44,7 +43,6 @@ PrivateKey 2: = Hash 2
  
 Derive the public key and address from each private key.
 
-That is
 PublicKey 1 = PublicKey (PrivateKey 1)
 Address 1 = Address (PublicKey 1)
 PublicKey 2 = PublicKey (PrivateKey 2)
