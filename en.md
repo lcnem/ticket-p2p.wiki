@@ -35,14 +35,10 @@ The 256 bit cryptographic hash function is H 256 (x), and we get as follows;<br>
 Hash 1: = H 256 (ID)<br>
 Hash 2: = H 256 (Hash 1)<br>
 We consider those 256 bit hash values ​​as secret keys.<br>
-
 PrivateKey 1: = Hash 1<br>
 PrivateKey 2: = Hash 2<br>
 
-
- 
 Derive the public key and address from each private key.<br>
-
 PublicKey 1 = PublicKey (PrivateKey 1)<br>
 Address 1 = Address (PublicKey 1)<br>
 PublicKey 2 = PublicKey (PrivateKey 2)<br>
