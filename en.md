@@ -7,6 +7,7 @@ The system of preventing resale  “Ticket Peer to Peer” developed by LCNEM.
 
 ## What is 「Ticket Peet to Peer」?
 “Ticket Peer to Peer” is a system that can prevent resale, and is made as a Software library with the public blockchains of the cryptocurrency NEM as the back end.
+This has improved version applicable not only to the ticket but also to the prevention of resale of account for charge game.(2019/2/11)
 
 Details will be described later and will be briefly described below.
 
@@ -24,20 +25,12 @@ By remitting the reward on the blockchains to the first reporter of resale, it c
 
 I will describe the detailed commentary on “Ticket Peer to Peer” as follows.
 
-Introduction
+### Introduction
 On the premise that
 ・Ticket is address of blockchains themselves
 ・Valid if the address has never received a transaction
 ・Invalid if the address has received a transaction
 
-2019/2/11 Postscript
-We edited it ,
-because corresponding to the description of the improved version applicable not only to the ticket but also to the prevention of resale of account for charge game.
-
-This system is patent pending.
-
-The new system is as follows:
-On the premise that:
 In the ticket management system, ticket unique IDs are allocated.
 The 256 bit cryptographic hash function is H 256 (x), and we get as follows;
 Hash 1: = H 256 (ID)
@@ -63,7 +56,7 @@ I will use the above information for explanation.
 
  
 
-When selling ticket:
+### When selling ticket:
 (In the billing game, it is “at the beginning of procedure of taking over account”.)
 
 First of all, ticket seller or charge game operator will acquire the user’s phone number by using SMS authentication etc.
@@ -81,7 +74,7 @@ Then the ticket (game) system sends a transaction Tx1 containing “Encrypt (Pho
 To put it clearly …
 the ticket (game) system sends the phone number to the Address 1 as an encrypted message on the NEM blockchains.
 
-When reselling:
+### When reselling:
 Suppose there are two players as follows:
 
 Ticket seller (charge game operator)
@@ -92,7 +85,7 @@ When resold, secondary purchaser can know the ticket (game account) ID.
 
 Therefore, the secondary purchaser informs the ticket seller (accounting game operator) “ID purchased by reselling”.
 
-When reporting:
+### When reporting:
 When reported, the operator derives PrivateKey 1 from the ID, decrypts the encrypted message by using f (PublicKeyS, PrivateKey 1), and reads the phone number.
 
 AddressS then sends a transaction of 0XEM transmission to Address 1.
@@ -112,7 +105,7 @@ When entering, ID is read and Address 2 is derived.
 
 AddressS then sends a transaction of 0XEM transmission to Address 2.
 
-Overall,
+### Overall,
 You declare in advance that the secondary purchasers who have reported will be given a reward.
 
 If you declare this declaration, you think that you will be BAN if you do resell and then reseller will not occur. In other words, if you declare that, entering the phase in which reseller occurs is not a solution for subgame.
@@ -144,7 +137,7 @@ subgame perfect equilibrium becomes ③, and resale is prevented.
 
  
 
-The Meaning of using blockchains
+### The Meaning of using blockchains
 The transaction history of Address 1 determines whether or not the report has been completed, and it is determined by the transaction of Address 2 whether or not it has been admitted to events etc..
 
 Since it is possible to have evidence that the reported or admitted has been made on the blockchains in a condition that (almost) impossible to falsify, the incentive structure for reward will be clarified.
