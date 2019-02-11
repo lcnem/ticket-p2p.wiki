@@ -5,7 +5,7 @@
 The system of preventing resale  “Ticket Peer to Peer” developed by LCNEM.
  
 
-## What is 「Ticket Peet to Peer」?
+## What is Ticket Peet to Peer?
 “Ticket Peer to Peer” is a system that can prevent resale, and is made as a Software library with the public blockchains of the cryptocurrency NEM as the back end.
 This has improved version applicable not only to the ticket but also to the prevention of resale of account for charge game.(2019/2/11)
 
@@ -26,8 +26,8 @@ By remitting the reward on the blockchains to the first reporter of resale, it c
 I will describe the detailed commentary on “Ticket Peer to Peer” as follows.
 
 ### Introduction(On the premise)
-・Ticket is address of blockchains themselves
-・Valid if the address has never received a transaction
+・Ticket is address of blockchains themselves<br>
+・Valid if the address has never received a transaction<br>
 ・Invalid if the address has received a transaction
 
 In the ticket management system, ticket unique IDs are allocated.
