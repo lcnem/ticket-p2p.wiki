@@ -81,9 +81,9 @@ CommonKey=f(PrivateKeyS,PublicKey1)=f(PublicKeyS,PrivateKey1)
 
 ゲーム理論でいう、コミットメントです。
 
-|1.転売|2.通報|
+|1.転売|2.通報||
 |---|---|---|
-|する||①|
+||する|①|
 |する|しない|②|
 |しない||③|
 
