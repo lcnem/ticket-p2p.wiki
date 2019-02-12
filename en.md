@@ -121,12 +121,14 @@ First of all, whether to report or not(2), the secondary purchaser chooses ①. 
 Next, about whether or not to resell(1), since the solution of subgame in 2. is ①, we will compare ① and ③.
 
 
- 
+
 Here, when ①, appropriate response to phone number will be taken.
 
 When purchasing a ticket or registering an account for charge game can not be done by that phone number again, it is thought that ③ is more beneficial than ① and ③ becomes a solution on individual level.
 
 In the case of resale of organization-wide in premier tickets, we can make the gain of ① smaller than ③ by taking an appropriate action to the contractor of the phone number.
+
+It may be possible to use personal information that is more accurate than a phone number for premier tickets.
 
 So to sum it up,
 subgame perfect equilibrium becomes ③, and resale is prevented.
