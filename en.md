@@ -130,7 +130,7 @@ In the case of resale of organization-wide in premier tickets, we can make the g
 
 It may be possible to use personal information that is more accurate than a phone number for premier tickets.
 
-So to sum it up,
+### So to sum it up,<br>
 subgame perfect equilibrium becomes ③, and resale is prevented.
 
  
